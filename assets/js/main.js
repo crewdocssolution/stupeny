@@ -7,7 +7,7 @@ document.querySelectorAll("[data-x]").forEach(b=>b.onclick=()=>m&&m.classList.re
 if(m)m.onclick=e=>{if(e.target===m)m.classList.remove("open")};
 const f=document.getElementById("cbf");
 if(f)f.onsubmit=e=>{e.preventDefault();const n=f.name.value.trim(),p=f.phone.value.trim();
-location.href="mailto:info@stupeny.org?subject="+encodeURIComponent("Zayavka")+"&body="+encodeURIComponent(n+"\n"+p);};
+location.href="mailto:mbostupeni.ods@gmail.com?subject="+encodeURIComponent("Zayavka")+"&body="+encodeURIComponent(n+"\n"+p);};
 if(!document.querySelector(".callbar")){
   const ru=location.pathname.indexOf("/ru")===0;
   const a=document.createElement("a");
